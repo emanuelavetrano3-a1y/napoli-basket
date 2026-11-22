@@ -130,7 +130,10 @@
    "inizio": "2026-11-21T18:00:00+00:00",
    "tutto_il_giorno": false,
    "luogo": "BTS Arena, Trento",
-   "punteggio": null,
+   "punteggio": [
+    100,
+    86
+   ],
    "link": "https://www.legabasket.it/calendario"
   },
   {

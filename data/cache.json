@@ -462,7 +462,10 @@
    "inizio": "2026-12-09T19:00:00+00:00",
    "tutto_il_giorno": false,
    "luogo": "ALCOTT ARENA, Viale Giochi Del Mediterraneo SNC, Napoli, 80125, Italy",
-   "punteggio": null,
+   "punteggio": [
+    103,
+    85
+   ],
    "link": "https://www.euroleaguebasketball.net/eurocup/"
   },
   {

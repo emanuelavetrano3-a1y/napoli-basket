@@ -316,14 +316,12 @@ END:VEVENT
 BEGIN:VEVENT
 UID:lba-25477@napoli-basket-calendario
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
-TRANSP:TRANSPARENT
-SUMMARY:🏀 Nutribullet Treviso Basket – Napoli (Serie A) – orario da 
- definire
+DTSTART:20270110T160000Z
+DTEND:20270110T180000Z
+SUMMARY:🏀 Nutribullet Treviso Basket – Napoli (Serie A)
+LOCATION:Palaverde\, Villorba
 DESCRIPTION:Serie A\n15° Giornata\nNutribullet Treviso Basket – Napoli B
- asketball\nOrario non ancora ufficiale: verrà aggiornato appena la lega l
- o comunica.\nhttps://www.legabasket.it/calendario
+ asketball\nhttps://www.legabasket.it/calendario
 URL:https://www.legabasket.it/calendario
 END:VEVENT
 BEGIN:VEVENT
@@ -341,40 +339,34 @@ END:VEVENT
 BEGIN:VEVENT
 UID:lba-25480@napoli-basket-calendario
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-TRANSP:TRANSPARENT
-SUMMARY:🏀 Armani Olimpia Milano – Napoli (Serie A) – orario da defin
- ire
+DTSTART:20270117T183000Z
+DTEND:20270117T203000Z
+SUMMARY:🏀 Armani Olimpia Milano – Napoli (Serie A)
+LOCATION:Unipol Forum\, Assago
 DESCRIPTION:Serie A\n16° Giornata\nArmani Olimpia Milano – Napoli Basket
- ball\nOrario non ancora ufficiale: verrà aggiornato appena la lega lo com
- unica.\nhttps://www.legabasket.it/calendario
+ ball\nhttps://www.legabasket.it/calendario
 URL:https://www.legabasket.it/calendario
 END:VEVENT
 BEGIN:VEVENT
 UID:lba-25494@napoli-basket-calendario
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
-TRANSP:TRANSPARENT
-SUMMARY:🏀 Napoli – Bertram Derthona Tortona (Serie A) – orario da de
- finire
+DTSTART:20270124T163000Z
+DTEND:20270124T183000Z
+SUMMARY:🏀 Napoli – Bertram Derthona Tortona (Serie A)
+LOCATION:Alcott Arena\, Napoli
 DESCRIPTION:Serie A\n17° Giornata\nNapoli Basketball – Bertram Derthona 
- Tortona\nOrario non ancora ufficiale: verrà aggiornato appena la lega lo 
- comunica.\nhttps://www.legabasket.it/calendario
+ Tortona\nhttps://www.legabasket.it/calendario
 URL:https://www.legabasket.it/calendario
 END:VEVENT
 BEGIN:VEVENT
 UID:lba-25502@napoli-basket-calendario
 DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20270131
-DTEND;VALUE=DATE:20270201
-TRANSP:TRANSPARENT
-SUMMARY:🏀 UNA Hotels Reggio Emilia – Napoli (Serie A) – orario da de
- finire
+DTSTART:20270130T190000Z
+DTEND:20270130T210000Z
+SUMMARY:🏀 UNA Hotels Reggio Emilia – Napoli (Serie A)
+LOCATION:PalaBigi\, Reggio nell'Emilia
 DESCRIPTION:Serie A\n18° Giornata\nUNA Hotels Reggio Emilia – Napoli Bas
- ketball\nOrario non ancora ufficiale: verrà aggiornato appena la lega lo 
- comunica.\nhttps://www.legabasket.it/calendario
+ ketball\nhttps://www.legabasket.it/calendario
 URL:https://www.legabasket.it/calendario
 END:VEVENT
 BEGIN:VEVENT

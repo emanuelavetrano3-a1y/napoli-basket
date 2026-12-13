@@ -160,7 +160,10 @@
    "inizio": "2026-12-12T19:30:00+00:00",
    "tutto_il_giorno": false,
    "luogo": "Palazzetto dello Sport, Roma",
-   "punteggio": null,
+   "punteggio": [
+    69,
+    79
+   ],
    "link": "https://www.legabasket.it/calendario"
   },
   {

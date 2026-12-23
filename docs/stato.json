@@ -1,9 +1,9 @@
 {
- "ultimo_controllo": "2026-12-19T21:17:38+00:00",
+ "ultimo_controllo": "2026-12-23T13:47:43+00:00",
  "stagione": "2026/27",
  "partite": 44,
  "fonti": {
   "lba": "ok (30 partite)",
-  "eurocup": "ok (14 partite)"
+  "eurocup": "ERRORE, uso i dati salvati: Impossibile scaricare https://api-live.euroleague.net/v2/competitions/U/seasons/U2026/games: Expecting value: line 1 column 1 (char 0)"
  }
 }

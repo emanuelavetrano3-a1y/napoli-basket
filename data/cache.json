@@ -444,7 +444,10 @@
    "inizio": "2026-12-23T17:00:00+00:00",
    "tutto_il_giorno": false,
    "luogo": "TOFAS SPOR SALONU, Fethiye Mahallesi, Nilüfer Hatun Cd. No:133, 16140 Nilüfer/Bursa, Turkiye",
-   "punteggio": null,
+   "punteggio": [
+    92,
+    87
+   ],
    "link": "https://www.euroleaguebasketball.net/eurocup/"
   },
   {

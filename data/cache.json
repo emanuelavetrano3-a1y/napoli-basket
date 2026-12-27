@@ -190,7 +190,10 @@
    "inizio": "2026-12-27T11:00:00+00:00",
    "tutto_il_giorno": false,
    "luogo": "PalaCarnera Credifriuli, Udine",
-   "punteggio": null,
+   "punteggio": [
+    85,
+    97
+   ],
    "link": "https://www.legabasket.it/calendario"
   },
   {
